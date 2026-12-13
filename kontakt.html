@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kontakt | Planinarsko društvo Vrh</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="index.html"><span>&#9650;</span> Vrh</a>
+<nav>
+<ul>
+<li><a href="index.html">Početna</a></li>
+<li><a href="ture.html">Ture</a></li>
+<li><a href="oprema.html">Oprema</a></li>
+<li><a href="kontakt.html" class="aktivna">Kontakt</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h2>Prijavi se na turu</h2>
+<p class="uvod">Popuni formu i javićemo ti se u roku od dva dana.</p>
+<form class="forma" action="#" method="post">
+<div>
+<label for="ime">Ime i prezime</label>
+<input type="text" id="ime" name="ime" placeholder="Marko Marković" required>
+</div>
+<div>
+<label for="email">Email adresa</label>
+<input type="email" id="email" name="email" placeholder="marko@primer.rs" required>
+</div>
+<div>
+<label for="tura">Tura</label>
+<select id="tura" name="tura">
+<option>Rtanj</option>
+<option>Fruška gora</option>
+<option>Stara planina</option>
+<option>Avala</option>
+</select>
+</div>
+<div>
+<label for="poruka">Poruka</label>
+<textarea id="poruka" name="poruka" placeholder="Imaš li neko pitanje?"></textarea>
+</div>
+<div class="potvrda">
+<input type="checkbox" id="uslovi" name="uslovi" required>
+<label for="uslovi">Razumem da je tura na sopstvenu odgovornost</label>
+</div>
+<div>
+<input class="dugme" type="submit" value="Pošalji prijavu">
+</div>
+</form>
+<div class="kontakt-podaci">
+<h3>Gde nas nalaziš</h3>
+<p>Adresa: Bulevar kralja Aleksandra 15, Beograd</p>
+<p>Telefon: 011 555 0123</p>
+<p>Email: info@vrh.example</p>
+</div>
+</main>
+<footer>
+<p>Planinarsko društvo Vrh, Beograd</p>
+</footer>
+</body>
+</html>
